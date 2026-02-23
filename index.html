@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to the Met Laag</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page active">
+    <button class="next-btn">NEXT</button>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+    <button class="next-btn">NEXT</button>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+    <button class="next-btn">NEXT</button>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+    <button class="next-btn">NEXT</button>
+</section>
+
+<!-- PAGE 5 - GAME -->
+<section class="page game-page">
+    <div class="game-container">
+
+        <h1>Guess The Celebrity 🎤</h1>
+
+        <div id="level-select">
+            <p>Select Difficulty:</p>
+            <button onclick="startGame('easy')">Easy</button>
+            <button onclick="startGame('medium')">Medium</button>
+            <button onclick="startGame('hard')">Hard</button>
+        </div>
+
+        <div id="game-area" style="display:none;">
+            <p id="clue"></p>
+
+            <input type="text" id="answerInput" placeholder="Type your answer here">
+            <button onclick="checkAnswer()">Submit</button>
+
+            <p id="result"></p>
+
+            <img id="celebrityImage">
+
+            <button id="continueBtn" style="display:none;"></button>
+        </div>
+
+    </div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page">
+    <button class="next-btn">NEXT</button>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page">
+    <button class="next-btn">FINISH</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
